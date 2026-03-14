@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Product list with cart</title>
+    <!-- <link
+      href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    /> -->
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="main.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <main>
+        <h1>Desserts</h1>
+        <div class="products" id="products"></div>
+      </main>
+      <aside class="cart">
+        <h2>Your cart (<span id="cart-count">0</span>)</h2>
+        <div class="cart-items">
+          <img src="assets/images/illustration-empty-cart.svg" alt="" />
+        </div>
+        <div class="cart-total">
+          <p>Order Total</p>
+          <strong>$ <span id="total-price">0</span></strong>
+        </div>
+        <div class="logo">
+          <img src="assets/images/icon-carbon-neutral.svg" alt="" />
+          <p>This a <span class="carbon">carbon-neutral</span> delivery</p>
+        </div>
+        <button class="confirm-btn">Confirm Order</button>
+      </aside>
+    </div>
+    <div id="overlay" class="hidden"></div>
+    <div id="order-confirmed-popup" class="hidden">
+      <h2>Order Confirmed</h2>
+      <p>We hope you enjoy your food!</p>
+      <div class="order-items"></div>
+      <p class="text">Order Total: <span id="popup-total">0</span></p>
+      <button id="start-new-order">Start New Order</button>
+    </div>
+
+    <!--  -->
+    <!-- Desserts -->
+    <!--  -->
+    <!-- Waffle with Berries -->
+    <!-- Waffle -->
+    <!-- 6.50 -->
+    <!-- Add to Cart -->
+    <!--  -->
+    <!-- Vanilla Bean Crème Brûlée -->
+    <!-- Crème Brûlée -->
+    <!-- 7.00 -->
+    <!-- Add to Cart -->
+    <!--  -->
+    <!-- Macaron Mix of Five -->
+    <!-- Macaron -->
+    <!-- 8.00 -->
+    <!-- Add to Cart -->
+    <!--  -->
+    <!-- Classic Tiramisu -->
+    <!-- Tiramisu -->
+    <!-- 5.50 -->
+    <!-- Add to Cart -->
+    <!--  -->
+    <!-- Pistachio Baklava -->
+    <!-- Baklava -->
+    <!-- 4.00 -->
+    <!-- Add to Cart -->
+    <!--  -->
+    <!-- Lemon Meringue Pie -->
+    <!-- Pie -->
+    <!-- 5.00 -->
+    <!-- Add to Cart -->
+    <!--  -->
+    <!-- Red Velvet Cake -->
+    <!-- Cake -->
+    <!-- 4.50 -->
+    <!-- Add to Cart -->
+    <!--  -->
+    <!-- Salted Caramel Brownie -->
+    <!-- Brownie -->
+    <!-- 4.50 -->
+    <!-- Add to Cart -->
+    <!--  -->
+    <!-- Vanilla Panna Cotta -->
+    <!-- Panna Cotta -->
+    <!-- 6.50 -->
+    <!-- Add to Cart -->
+    <!--  -->
+    <!-- Your Cart (Quantity) -->
+    <!-- Your added items will appear here -->
+
+    <!-- <div class="attribution"> -->
+    <!-- Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.  -->
+    <!-- Coded by <a href="#">Your Name Here</a>. -->
+    <!-- </div> -->
+  </body>
+</html>
