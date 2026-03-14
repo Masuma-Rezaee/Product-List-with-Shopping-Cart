@@ -34,6 +34,10 @@ body {
   background-color: var(--rose-50);
   max-width: 1440px;
 }
+.header{
+  margin-left: 30px;
+}
+
 
 .products {
   display: grid;
@@ -176,23 +180,26 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 24px;
+  font-weight: 700;
 }
 .increase{
   border: 1px solid #fff;
   color: #fff;
   border-radius: 50%;
   text-align: center;
-  padding: 1px;
+  padding: 2px;
+
 }
 .decrease{
   border: 1px solid #fff;
-  color: #fff;
   border-radius: 50%;
   text-align: center;
-  padding: 1px;
-  margin: 2px;
+padding: 2px; 
+font-size: 12px; 
+font-weight: 700;
 }
+
 
 .quantity-btn span{
   cursor: pointer;
@@ -297,9 +304,6 @@ font-size:14px;
 color:var(--rose-500);
 
 }
-
-
-
 #start-new-order{
 width:100%;
 margin-top:20px;
